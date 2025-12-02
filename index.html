@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Salão Bella Rosa | Agendamento Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="carousel.css">
+
+</head>
+<body>
+
+<nav class="navbar fixed-top navbar-expand-lg shadow" style="background: linear-gradient(90deg,#ffb6c1,#add8e6);">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-dark">💖 Salão Bella Rosa</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="menu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#agenda">Agendamento</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CAROUSEL TOPO -->
+<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-inner">
+<div class="carousel-item active">
+  <img src="https://i.pinimg.com/originals/d8/66/ed/d866ed53073b7e164383126444a20df8.jpg" class="d-block w-100 img-carousel">
+</div>
+
+<button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#myCarousel">
+<span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" data-bs-slide="next" data-bs-target="#myCarousel">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="container py-5">
+
+<h2 class="text-center text-rosa mb-4">Nossos Serviços</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<div class="card">
+<img src="https://img77.uenicdn.com/image/upload/v1520614645/service_images/shutterstock_18791425.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Cortes</h5>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card">
+<img src="https://img.freepik.com/fotos-gratis/higiene-e-cuidado-das-unhas-secando-o-esmalte_23-2148766572.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top">
+<div class="card-body text-center">
+<h5>Unhas</h5>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card">
+<img src="https://clinicaioa.com.br/wp-content/uploads/elementor/thumbs/Maquiagem-e-a-saude-dos-olhos-1-1-pnw7bvvz29f1xj58yw01vqgc18lyzvkda84djdkbhs.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Maquiagem</h5>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card">
+<img src="https://media.istockphoto.com/id/1887700422/pt/foto/hairdresser-creating-a-beautiful-finish-with-drying.jpg?s=612x612&w=0&k=20&c=VDYKg5poSjxV5OPyZUy4mzNRRHnfeqUOYg7FeMcdtIw=" class="card-img-top">
+<div class="card-body text-center">
+<h5>Escova</h5>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card">
+<img src="https://galeriaglaser.com.br/wp-content/uploads/2018/11/glaser_blog01_outubro-e1577733833425.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Sobrancelha</h5>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card">
+<img src="https://protectionforbeauty.volkdobrasil.com.br/blog/wp-content/uploads/2023/04/post_thumbnail-8a0c1156a7dc7f8f06e0ea7b5d84381d-1024x683.jpeg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Tratamentos</h5>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- AGENDAMENTO -->
+<section id="agenda" class="container py-5">
+
+<h2 class="text-center mb-4 text-rosa">Agendar horário</h2>
+
+<form onsubmit="return confirmarAgendamento()" class="card p-4 shadow">
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label>Seu nome</label>
+<input type="text" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Telefone</label>
+<input type="tel" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Data</label>
+<input type="date" id="data" onchange="mostrarHorarios()" class="form-control" required>
+</div>
+
+<div class="col-md-6 mb-3">
+<label>Horários disponíveis</label>
+<select id="hora" class="form-control" required>
+<option>Escolha uma data</option>
+</select>
+</div>
+
+<div class="col-md-12 mb-3">
+<label>Serviço</label>
+<select class="form-control">
+<option>Corte</option>
+<option>Unha</option>
+<option>Escova</option>
+<option>Maquiagem</option>
+<option>Sobrancelha</option>
+</select>
+</div>
+
+</div>
+
+<button type="submit" class="btn btn-rosa w-100">Confirmar Agendamento</button>
+
+</form>
+
+</section>
+
+<footer class="text-center text-white p-3" style="background:#ffb6c1;">
+📍 Rua da Beleza, 100 | 📱 (11) 99999-9999
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function mostrarHorarios() {
+  let horarios = [
+    "09:00","10:00","11:00",
+    "13:00","14:00","15:00",
+    "16:00","17:00","18:00"
+  ];
+
+  let select = document.getElementById("hora");
+  select.innerHTML = "";
+
+  horarios.forEach(h => {
+    let opt = document.createElement("option");
+    opt.textContent = h;
+    select.appendChild(opt);
+  });
+}
+
+function confirmarAgendamento() {
+  alert("✅ Seu horário foi reservado com sucesso!");
+  return false;
+}
+</script>
+
+</body>
+</html>

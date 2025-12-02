@@ -1,0 +1,38 @@
+body {
+  background: #f0f8ff;
+  padding-top: 80px;
+}
+
+.text-rosa {
+  color: #ff69b4;
+}
+
+.btn-rosa {
+  background: linear-gradient(90deg,#ff69b4,#87cefa);
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+
+.btn-rosa:hover {
+  opacity: 0.9;
+}
+
+.img-carousel {
+  height: 65vh;
+  object-fit: cover;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
